@@ -1,4 +1,5 @@
 ![example big message](https://i.imgur.com/CurNVHa.png)
+See https://scaleform.devtesting.pizza/#MP_BIG_MESSAGE_FREEMODE for more details.
 
 With alt:V NativeUI you can easily display messages like these. All of the available messages are located in the static class
 ````
