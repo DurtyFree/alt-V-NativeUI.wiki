@@ -1,4 +1,4 @@
-![example big message](https://i.imgur.com/OiPnQI3.png)
+![example big message](https://i.imgur.com/CurNVHa.png)
 
 With alt:V NativeUI you can easily display messages like these. All of the available messages are located in the static class
 ````
