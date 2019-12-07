@@ -1,6 +1,7 @@
-![example big message](https://i.imgur.com/OiPnQI3.png)
+![example mid sized message](https://i.imgur.com/OiPnQI3.png)
+See https://scaleform.devtesting.pizza/#MIDSIZED_MESSAGE for more details.
 
-With alt:V NativeUI you can easily display messages like these. All of the available messages are located in the static class
+With alt:V NativeUI you can easily display messages like these. All of the available messages are located in the static class.
 ````
 NativeUI.MidsizedMessage
 ````
